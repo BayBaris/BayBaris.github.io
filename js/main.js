@@ -38,7 +38,7 @@
   });
 
   // Bölümler ekrana girince yumuşakça belirir.
-  const targets = document.querySelectorAll(".quest, .profile-card, .skill-group, .timeline li, .contact-list");
+  const targets = document.querySelectorAll(".quest, .profile-card, .skill-group, .timeline li, .ach, .contact-list");
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver((entries) => {
       entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });

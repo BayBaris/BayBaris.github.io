@@ -51,7 +51,7 @@ ul, ol { list-style: none; }
 /* Chakra Petch'in en kalın kesimi 700; bir tık daha dolgun görünsün diye boyutla orantılı ince kontur */
 .title, .brand, .motto, .tag, .menu-item, .section-no, .section-head h2, .group-label strong,
 .quest h3, .quest-state, .quest-link, .chips li, .profile-name, .avatar, .skill-group h3, .skill,
-.when, .timeline h3, .status, .contact-list a, .rm-points a, .scroll-cue {
+.when, .timeline h3, .ach h3, .ach-rarity, .ach-verify, .status, .contact-list a, .rm-points a, .scroll-cue {
   -webkit-text-stroke: var(--heft, 0.022em) currentColor;
   paint-order: stroke fill;
 }
@@ -81,10 +81,11 @@ ul, ol { list-style: none; }
 .rm-points { position: relative; height: 100%; }
 .rm-points li { position: absolute; left: 0; transform: translateY(-50%); }
 .rm-points li:nth-child(1) { top: 0; }
-.rm-points li:nth-child(2) { top: 25%; }
-.rm-points li:nth-child(3) { top: 50%; }
-.rm-points li:nth-child(4) { top: 75%; }
-.rm-points li:nth-child(5) { top: 100%; }
+.rm-points li:nth-child(2) { top: 20%; }
+.rm-points li:nth-child(3) { top: 40%; }
+.rm-points li:nth-child(4) { top: 60%; }
+.rm-points li:nth-child(5) { top: 80%; }
+.rm-points li:nth-child(6) { top: 100%; }
 .rm-points a {
   display: block; padding: 4px 0 4px 20px; white-space: nowrap;
   font-family: var(--display); font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
@@ -203,6 +204,21 @@ ul, ol { list-style: none; }
 .where { color: var(--muted); font-size: 14px; margin-bottom: 4px; }
 .timeline p:last-child { color: #cfd0d5; font-size: 15px; max-width: 720px; }
 
+/* Başarımlar: öne çıkan iki "efsanevi" kart, altında küçük rozetler */
+.ach-featured { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 18px; }
+.ach-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px; }
+.ach-group { display: grid; gap: 10px; align-content: start; }
+.ach-group .group-label { margin: 8px 0 0; font-size: 13px; }
+.ach { display: block; position: relative; background: var(--panel); border: 1px solid var(--line); padding: 14px 16px; text-decoration: none; transition: border-color 0.15s, transform 0.15s; }
+a.ach:hover, a.ach:focus-visible { border-color: var(--accent-text); transform: translateY(-2px); outline: none; }
+.ach h3 { font-family: var(--display); font-weight: 700; font-size: 16px; line-height: 1.25; }
+.ach-meta { color: var(--muted); font-size: 13px; margin-top: 4px; }
+.ach-epic { border: 1px solid var(--accent); background: linear-gradient(135deg, var(--accent-dim), var(--panel) 70%); padding: 22px 24px; }
+.ach-epic h3 { font-size: 22px; margin-top: 6px; }
+.ach-icon { width: 34px; height: 34px; fill: none; stroke: var(--accent-text); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ach-rarity { position: absolute; top: 22px; right: 24px; font-family: var(--display); font-weight: 700; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-text); }
+.ach-verify { display: inline-block; margin-top: 10px; font-family: var(--display); font-weight: 700; color: var(--accent-text); letter-spacing: 0.04em; }
+
 /* İletişim */
 .contact-lead { font-size: 20px; max-width: 620px; margin-bottom: 22px; }
 .contact-list { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -219,6 +235,7 @@ ul, ol { list-style: none; }
 
 @media (max-width: 760px) {
   .profile { grid-template-columns: 1fr; }
+  .ach-featured, .ach-groups { grid-template-columns: 1fr; }
   .menu-item { font-size: 21px; }
   .menu-hint { display: none; }
   .logo-mark { width: 46vw; right: -16vw; top: auto; bottom: 7vh; transform: none; opacity: 0.35; }
