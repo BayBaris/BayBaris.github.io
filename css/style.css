@@ -203,6 +203,8 @@ ul, ol { list-style: none; }
 .timeline h3 { font-family: var(--display); font-weight: 700; font-size: 22px; line-height: 1.2; }
 .where { color: var(--muted); font-size: 14px; margin-bottom: 4px; }
 .timeline p:last-child { color: #cfd0d5; font-size: 15px; max-width: 720px; }
+.timeline p a { color: var(--accent-text); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.timeline p a:hover { text-decoration: underline; }
 
 /* Başarımlar: öne çıkan iki "efsanevi" kart, altında küçük rozetler */
 .ach-featured { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 18px; }
