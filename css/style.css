@@ -179,6 +179,27 @@ ul, ol { list-style: none; }
 .quest-link { display: inline-block; margin-top: 10px; font-family: var(--display); font-weight: 700; color: var(--accent-text); text-decoration: none; letter-spacing: 0.04em; }
 .quest-link:hover { text-decoration: underline; }
 
+/* Pisi'nin sunumuna davet şeridi; yol haritası kırmızının üstüne binmesin diye soldan paylı */
+.invite { background: var(--accent); color: var(--accent-ink); margin: 110px 0 24px; scroll-margin-top: 170px; }
+.invite-inner { position: relative; max-width: var(--max); height: 300px; padding: 0 clamp(20px, 4vw, 40px); display: flex; align-items: center; }
+.invite-text { max-width: 540px; }
+.invite h2 { font-family: var(--display); font-weight: 700; font-size: clamp(32px, 4.4vw, 48px); line-height: 1.1; }
+.invite p { font-size: 18px; margin: 12px 0 20px; }
+.invite-link { display: inline-block; background: var(--bg); color: var(--text); font-family: var(--display); font-weight: 700; font-size: 18px; letter-spacing: 0.03em; padding: 12px 26px; text-decoration: none; }
+.invite-link:hover, .invite-link:focus-visible { background: var(--text); color: var(--bg); outline: none; }
+.invite img { position: absolute; right: clamp(20px, 4vw, 40px); bottom: 0; height: 380px; width: auto; }
+@media (min-width: 761px) {
+  .invite { margin-left: 150px; }
+}
+@media (min-width: 1401px) {
+  .invite-inner { margin-left: calc((100% + 150px - var(--max)) / 2 - 150px); }
+}
+@media (max-width: 760px) {
+  .invite { margin-top: 48px; }
+  .invite-inner { height: auto; flex-direction: column; align-items: flex-start; padding-top: 32px; }
+  .invite img { position: static; height: 240px; margin: 20px auto 0; }
+}
+
 /* Proje kapağı ve büyütme penceresi */
 .has-cover { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 24px; align-items: start; }
 .quest-cover { display: block; width: 100%; padding: 0; border: 1px solid var(--line); background: var(--bg); color: inherit; text-decoration: none; cursor: pointer; }
@@ -228,7 +249,7 @@ main.case + .footer { margin: 0 auto; }
 /* Oyuncu profili */
 .profile { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 28px; }
 .profile-card { background: var(--panel); border: 1px solid var(--line); padding: 24px; display: grid; grid-template-columns: auto 1fr; gap: 18px; align-content: start; }
-.avatar { width: 84px; height: 84px; border: 2px solid var(--accent); display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 28px; color: var(--accent-text); background: var(--accent-dim); }
+.avatar { width: 112px; height: 112px; background: var(--accent); }
 .profile-name { font-family: var(--display); font-weight: 700; font-size: 24px; margin-top: 8px; line-height: 1.2; }
 .profile-role { color: var(--muted); font-size: 14px; }
 .profile-bio { grid-column: 1 / -1; color: #cfd0d5; font-size: 15px; }
