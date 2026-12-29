@@ -71,5 +71,18 @@
   window.addEventListener("resize", updateRoadmap);
   updateRoadmap();
 
+  // Kapak görselini pencerede büyütür; pencerenin dışına tıklamak da kapatır.
+  const zoom = document.querySelector(".zoom");
+  document.querySelectorAll("[data-zoom]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const source = button.querySelector("img");
+      const target = zoom.querySelector("img");
+      target.src = source.src;
+      target.alt = source.alt;
+      zoom.showModal();
+    });
+  });
+  zoom.addEventListener("click", (e) => { if (e.target === zoom || e.target.closest(".zoom-close")) zoom.close(); });
+
   document.getElementById("year").textContent = new Date().getFullYear();
 })();

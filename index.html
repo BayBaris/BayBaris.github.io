@@ -12,7 +12,7 @@
   <link rel="icon" href="assets/brand/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   <meta name="theme-color" content="#0D0F14">
-  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body>
   <a class="skip" href="#projeler">İçeriğe geç</a>
@@ -74,7 +74,31 @@
 
       <p class="group-label"><strong>Güncel Projeler</strong> · 2026</p>
       <div class="quests">
-        <article class="quest quest-featured">
+        <article class="quest quest-featured has-cover">
+          <a class="quest-cover" href="projects/gamfed.html" aria-label="GamFed Türkiye çalışmasını incele">
+            <img src="assets/projects/gamfed/cover.webp" width="1600" height="900" loading="lazy" alt="GamFed Türkiye'nin yeni ana sayfası: üstte tek satırlık menü, altında alan seçimi ve balon desenli kapaklarla yazı kartları">
+          </a>
+          <div>
+          <div class="quest-head">
+            <h3>GamFed Türkiye</h3>
+          </div>
+          <p class="quest-meta">Topluluk Blogu için UI/UX Çalışması</p>
+          <ul class="quest-body">
+            <li>Sitede zaten olan özelliklerin yalnızca UI/UX tarafını, okumayı öne alacak şekilde yeniledim.</li>
+            <li>Olmayanları kendi fikirlerimle ekledim: okuma rotaları, rozetler ve üyelik istemeden yazı kaydetme.</li>
+            <li>Telefondaki süzgeçleri ve alt çubuğu ayrıca tasarladım.</li>
+          </ul>
+          <ul class="chips"><li>UI/UX Tasarımı</li><li>WordPress Teması</li><li>Duyarlı Tasarım</li><li>Oyunlaştırma</li><li>Koyu Tema</li></ul>
+          <p class="quest-team"><b>Topluluktaki görevim:</b> GamFed Türkiye Kaptanı</p>
+          <a class="quest-link" href="projects/gamfed.html">Çalışmayı incele →</a>
+          </div>
+        </article>
+
+        <article class="quest quest-featured has-cover">
+          <button class="quest-cover" type="button" data-zoom aria-label="JSON Imager ekran görüntüsünü büyüt">
+            <img src="assets/projects/jimg/cover.webp" width="1138" height="640" loading="lazy" alt="JSON Imager: solda belge ağacı, sağda ürün listesi tablosu">
+          </button>
+          <div>
           <div class="quest-head">
             <h3>JSON Imager</h3>
             <span class="quest-state">Sürüm 1.1.0</span>
@@ -89,6 +113,7 @@
           <p class="quest-team"><b>Geliştirici:</b> Barış Karakaya · Türkçe ve İngilizce arayüz</p>
           <a class="quest-link" href="https://github.com/BayBaris/jimg" target="_blank" rel="noopener">Kaynak kod →</a>
           <a class="quest-link" href="https://github.com/BayBaris/jimg/releases/latest" target="_blank" rel="noopener">İndir (Windows) →</a>
+          </div>
         </article>
       </div>
 
@@ -268,11 +293,13 @@
     </section>
   </main>
 
+  <dialog class="zoom" aria-label="Büyük görsel"><button type="button" class="zoom-close">Kapat</button><img alt=""></dialog>
+
   <footer class="footer">
     <span>© <span id="year">2026</span> Barış Karakaya</span>
     <a href="#baslangic">Ana Menüye Dön ↑</a>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>
